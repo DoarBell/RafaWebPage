@@ -12,8 +12,32 @@
     --christmas-white: rgba(208, 253, 255, 0.667);
 }
 
+body{
+  margin: 0;
+  position: relative;
+}
+
+body::before{
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url(images/alexander-grey-62vi3TG5EDg-unsplash.jpg) center / cover no-repeat;;
+  opacity: 0.3;
+  z-index: -1;
+}
+
 .main-body{
     background-color: var(--christmas-red);
+}
+
+.info-section-1{
+  height: 80dvh;
+  width: 100%;
+  background-image: url(images/dinner.jpg);
+}
+
+.info-section-chef{
+  height: 100%;
 }
 
 .btn{
@@ -25,13 +49,21 @@
 .card{
     background-color: var(--rafa-black);
     color: white;
-    min-height: 300px;
+    min-height: 400px;
+}
+
+.nav-link{
+  font-size: x-large;
+}
+
+.navbar-brand{
+  font-size: x-large;
 }
 
 .card .food{
     flex: 0 0 20%;
     min-height: 0;
-    width: 40%;
+    width: 60%;
     object-fit: cover;
 }
 
@@ -153,7 +185,6 @@
 
 #special{
     margin-top: 10px;
-    background-color: var(--christmas-red);
 }
 
 .snowflake {
